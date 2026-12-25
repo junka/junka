@@ -25,6 +25,12 @@ I enjoy working close to the metal: designing high-performance networking and Li
 
 | Project | What it does |
 | --- | --- |
+| [**inferchip**](https://github.com/junka/inferchip) | In-progress inference accelerator architecture and RTL for MoE LLMs and image generation. |
+| [**wanyi**](https://github.com/junka/wanyi) | Dependency-free C++17 agent runtime designed for portable AI glasses and embedded platforms. |
+| [**vkcuda**](https://github.com/junka/vkcuda) | CUDA-like language targeting Vulkan through GLSL or MLIR/SPIR-V. |
+| [**HALCodec**](https://github.com/junka/HALCodec) | Unified C++ interface for hardware video codecs across vendor backends. |
+| [**flagent**](https://github.com/junka/flagent) | Concurrent multi-agent framework for CTF and security research. |
+| [**JJPlayer**](https://github.com/junka/JJPlayer) | Work-in-progress Electron video player for common media containers and codecs. |
 | [**HAMi-core**](https://github.com/junka/HAMi-core) | Transparent, in-container GPU resource control for CUDA workloads. |
 | [**vkop**](https://github.com/junka/vkop) | A simple AI inference engine based on Vulkan. |
 | [**vkcompbench**](https://github.com/junka/vkcompbench) | GPU compute capability benchmarking with Vulkan. |
